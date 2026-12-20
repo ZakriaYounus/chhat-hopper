@@ -1,0 +1,1508 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dacbe958c1bfadd48b38b2dc7d67cb43, type: 3}
+  m_Name: Zone4
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  zoneName: Zone 4 - Food Street
+  description: A calm street full of coins. Chain perfect landings!
+  theme: 3
+  skyColor: {r: 0.4862745, g: 0.79607844, b: 1, a: 1}
+  goalDistance: 850
+  milestoneEvery: 50
+  laneWidth: 3.4
+  roofWidth: 3
+  startZ: 0
+  playerStartZ: 1
+  playerStartHeight: 0.1
+  takeoffLineZ: 28
+  timingBarAfterLine: 2.5
+  killHeight: -6
+  roofs:
+  - lane: 0
+    startZ: 0
+    length: 30.5
+    height: 0
+    type: {fileID: 11400000, guid: 7fb8dea7087376f42bf3301b8c3f8d71, type: 2}
+  - lane: 0
+    startZ: 34
+    length: 20.187954
+    height: 0.3
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 57.27364
+    length: 20.130333
+    height: -0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 81.00248
+    length: 23.044044
+    height: -0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 107.98362
+    length: 18.20254
+    height: 0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 129.60808
+    length: 19.42498
+    height: -0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 152.04768
+    length: 23.602964
+    height: 0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 179.27097
+    length: 23.92501
+    height: -0.2
+    type: {fileID: 11400000, guid: 7fb8dea7087376f42bf3301b8c3f8d71, type: 2}
+  - lane: 0
+    startZ: 206.20386
+    length: 18.93562
+    height: 0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 229.26843
+    length: 5.440119
+    height: -0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 238.19295
+    length: 5.814384
+    height: -0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 247.52454
+    length: 5.668022
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 257.01013
+    length: 5.8243203
+    height: 0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 266.596
+    length: 5.007528
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 275.24326
+    length: 5.179476
+    height: 0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 283.71878
+    length: 23.233221
+    height: -0.3
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 310.7498
+    length: 18.833494
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 332.62112
+    length: 23.4199
+    height: -0.3
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 359.9086
+    length: 5.4475446
+    height: -0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 369.1717
+    length: 5.9257536
+    height: 0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 379.02817
+    length: 6.4924498
+    height: 0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 389.2775
+    length: 5.8080115
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 398.52975
+    length: 21.065254
+    height: 0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 423.33133
+    length: 5.27729
+    height: -0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 432.58044
+    length: 5.7770667
+    height: 0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 442.02493
+    length: 5.0078664
+    height: 0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 450.55478
+    length: 6.004511
+    height: -0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 460.1849
+    length: 6.080955
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 469.8277
+    length: 17.321032
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 491.23978
+    length: 5.4341745
+    height: 0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 500.4081
+    length: 6.111294
+    height: 0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 510.36877
+    length: 6.145902
+    height: -0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 520.2781
+    length: 5.8983097
+    height: 0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 530.2056
+    length: 22.598782
+    height: -0.2
+    type: {fileID: 11400000, guid: 7fb8dea7087376f42bf3301b8c3f8d71, type: 2}
+  - lane: 0
+    startZ: 556.5942
+    length: 22.211134
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 582.7708
+    length: 5.8052387
+    height: 0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 592.7021
+    length: 5.0968056
+    height: -0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 601.976
+    length: 5.7201104
+    height: 0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 611.2736
+    length: 5.638024
+    height: 0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 620.6237
+    length: 5.5827804
+    height: -0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 630.35034
+    length: 6.0247326
+    height: 0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 639.8819
+    length: 6.445375
+    height: 0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 650.30664
+    length: 6.207042
+    height: 0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 660.30927
+    length: 5.6674523
+    height: -0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 669.73065
+    length: 5.2023077
+    height: 0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 678.52673
+    length: 6.2846146
+    height: -0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 688.21594
+    length: 5.9411607
+    height: -0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 698.3508
+    length: 5.9537024
+    height: -0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 707.85297
+    length: 5.67537
+    height: 0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 717.1894
+    length: 5.7427855
+    height: -0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 726.2019
+    length: 5.168714
+    height: 0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 734.9687
+    length: 5.27493
+    height: -0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 744.00684
+    length: 5.715387
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 753.555
+    length: 6.1693068
+    height: -0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 763.8589
+    length: 5.259065
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 772.5603
+    length: 23.392437
+    height: -0.3
+    type: {fileID: 11400000, guid: 7fb8dea7087376f42bf3301b8c3f8d71, type: 2}
+  - lane: 0
+    startZ: 799.2891
+    length: 19.076736
+    height: 0
+    type: {fileID: 11400000, guid: 7fb8dea7087376f42bf3301b8c3f8d71, type: 2}
+  - lane: 0
+    startZ: 821.7912
+    length: 23.598225
+    height: -0.2
+    type: {fileID: 11400000, guid: 7fb8dea7087376f42bf3301b8c3f8d71, type: 2}
+  - lane: 0
+    startZ: 848.5121
+    length: 41.487915
+    height: 0
+    type: {fileID: 11400000, guid: 7fb8dea7087376f42bf3301b8c3f8d71, type: 2}
+  - lane: -1
+    startZ: 55.760094
+    length: 12.506726
+    height: -0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: -1
+    startZ: 72.9219
+    length: 11.56012
+    height: 0.1
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 88.28411
+    length: 11.82999
+    height: -0.3
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 103.33229
+    length: 8.525873
+    height: -0.2
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 117.447174
+    length: 15.243155
+    height: -0.4
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: -1
+    startZ: 136.96216
+    length: 11.042746
+    height: -0.2
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: -1
+    startZ: 152.90063
+    length: 14.8719
+    height: -0
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: -1
+    startZ: 173.27846
+    length: 11.772144
+    height: -0
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: -1
+    startZ: 190.86546
+    length: 14.585632
+    height: -0.1
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 210.5824
+    length: 11.290322
+    height: -0.1
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: -1
+    startZ: 224.88362
+    length: 14.734072
+    height: -0
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 244.5926
+    length: 14.810643
+    height: 0.4
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: -1
+    startZ: 276.82114
+    length: 10.718065
+    height: -0.1
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 298.25177
+    length: 10.096987
+    height: -0.3
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: -1
+    startZ: 320.47333
+    length: 12.207893
+    height: 0.5
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: -1
+    startZ: 335.87155
+    length: 13.304401
+    height: -0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: -1
+    startZ: 352.8527
+    length: 12.303207
+    height: 0.4
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: -1
+    startZ: 370.19928
+    length: 9.853442
+    height: -0.3
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: -1
+    startZ: 385.01828
+    length: 11.326924
+    height: 0.2
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 419.84625
+    length: 12.6783
+    height: -0.3
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: -1
+    startZ: 445.52222
+    length: 14.635292
+    height: -0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: -1
+    startZ: 465.35883
+    length: 14.046442
+    height: -0
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 484.27454
+    length: 14.160753
+    height: 0.2
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 502.76086
+    length: 11.024445
+    height: 0.4
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 518.142
+    length: 13.746102
+    height: -0
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 537.75464
+    length: 11.622436
+    height: 0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: -1
+    startZ: 552.8071
+    length: 12.577993
+    height: 0.1
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 568.8537
+    length: 14.381176
+    height: 0.5
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: -1
+    startZ: 587.48004
+    length: 15.548401
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: -1
+    startZ: 617.80676
+    length: 14.200733
+    height: 0
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 636.2736
+    length: 11.017117
+    height: 0.1
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: -1
+    startZ: 689.8904
+    length: 8.020703
+    height: 0.3
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 703.7242
+    length: 10.376107
+    height: 0.5
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 719.7447
+    length: 10.740313
+    height: -0.3
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: -1
+    startZ: 734.34955
+    length: 9.006557
+    height: 0.3
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 747.5055
+    length: 12.9711895
+    height: 0.4
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: -1
+    startZ: 765.1948
+    length: 15.573442
+    height: 0.3
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: -1
+    startZ: 783.848
+    length: 12.146721
+    height: 0.4
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: -1
+    startZ: 799.6494
+    length: 11.979462
+    height: 0.2
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: -1
+    startZ: 815.7239
+    length: 8.757468
+    height: 0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 1
+    startZ: 43.473366
+    length: 13.90092
+    height: 0.5
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 60.677002
+    length: 10.4162655
+    height: 0.6
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 74.64943
+    length: 12.143133
+    height: 0.3
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 1
+    startZ: 92.19212
+    length: 9.757608
+    height: 0.5
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 106.76717
+    length: 10.607666
+    height: -0.3
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 130.51732
+    length: 10.739343
+    height: 0.6
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 151.59998
+    length: 9.563196
+    height: 0.3
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 164.70203
+    length: 12.614336
+    height: 0.4
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 183.02989
+    length: 12.174175
+    height: 0.5
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: 1
+    startZ: 211.95258
+    length: 9.259862
+    height: -0.1
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 226.44792
+    length: 15.194401
+    height: 0.2
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 255.31206
+    length: 12.762516
+    height: 0.7
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 272.64847
+    length: 15.0144825
+    height: 0.2
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 293.34467
+    length: 11.391719
+    height: 0.5
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 1
+    startZ: 309.8457
+    length: 10.879751
+    height: 0.6
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 1
+    startZ: 325.48062
+    length: 11.70378
+    height: 0.6
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 356.13742
+    length: 11.187672
+    height: -0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 1
+    startZ: 371.74963
+    length: 11.250069
+    height: 0.3
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 388.6271
+    length: 9.729271
+    height: -0.3
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 402.09195
+    length: 11.686273
+    height: 0.4
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 1
+    startZ: 427.8456
+    length: 12.8414
+    height: -0.1
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 445.3702
+    length: 9.933043
+    height: -0.3
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: 1
+    startZ: 460.10507
+    length: 13.143946
+    height: 0.4
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 1
+    startZ: 478.1915
+    length: 12.272858
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 1
+    startZ: 506.02277
+    length: 9.921879
+    height: 0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 1
+    startZ: 541.7855
+    length: 11.506281
+    height: -0.3
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 1
+    startZ: 556.3647
+    length: 13.790849
+    height: -0.1
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 582.03235
+    length: 8.58658
+    height: -0.3
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 605.4221
+    length: 11.038306
+    height: 0.2
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 630.4235
+    length: 10.373555
+    height: 0.4
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 645.2349
+    length: 12.857283
+    height: 0.5
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 664.0725
+    length: 8.358298
+    height: -0.2
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: 1
+    startZ: 676.3823
+    length: 12.83457
+    height: 0.5
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 692.2752
+    length: 12.601856
+    height: -0.2
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 710.0679
+    length: 13.9694195
+    height: -0.4
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 1
+    startZ: 746.8086
+    length: 11.653536
+    height: 0
+    type: {fileID: 11400000, guid: 07415a37f703c144b8f2d51fceec4833, type: 2}
+  - lane: 1
+    startZ: 764.14545
+    length: 9.613928
+    height: -0.1
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 777.9597
+    length: 8.852221
+    height: 0.5
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 792.022
+    length: 14.577164
+    height: -0.1
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  coinArcs:
+  - lane: 0
+    startZ: 29
+    endZ: 33.5
+    baseHeight: 1.2
+    arcHeight: 2.5
+    count: 4
+  - lane: 0
+    startZ: 37
+    endZ: 51.187954
+    baseHeight: 1.3
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 52.187954
+    endZ: 59.27364
+    baseHeight: 1.5
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 60.27364
+    endZ: 74.40398
+    baseHeight: 1
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 75.40398
+    endZ: 83.00248
+    baseHeight: 1.2
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 84.00248
+    endZ: 101.046524
+    baseHeight: 0.9
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 102.046524
+    endZ: 109.98362
+    baseHeight: 1.1
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 110.98362
+    endZ: 123.18616
+    baseHeight: 1.2
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 124.18616
+    endZ: 131.60808
+    baseHeight: 1.4000001
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 132.60808
+    endZ: 146.03305
+    baseHeight: 0.9
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 147.03305
+    endZ: 154.04768
+    baseHeight: 1.1
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 155.04768
+    endZ: 172.65065
+    baseHeight: 1.1
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 173.65065
+    endZ: 181.27097
+    baseHeight: 1.3000001
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 182.27097
+    endZ: 200.19598
+    baseHeight: 0.8
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 201.19598
+    endZ: 208.20386
+    baseHeight: 1
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 209.20386
+    endZ: 222.13948
+    baseHeight: 1.2
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 223.13948
+    endZ: 231.26843
+    baseHeight: 1.4000001
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 230.26843
+    endZ: 233.70856
+    baseHeight: 1.1
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 239.19295
+    endZ: 243.00732
+    baseHeight: 1.1
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 248.52454
+    endZ: 252.19257
+    baseHeight: 1
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 258.01013
+    endZ: 261.83444
+    baseHeight: 1.2
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 267.596
+    endZ: 270.60355
+    baseHeight: 1
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 276.24326
+    endZ: 279.42273
+    baseHeight: 1.4000001
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 286.71878
+    endZ: 303.952
+    baseHeight: 0.7
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 304.952
+    endZ: 312.7498
+    baseHeight: 0.90000004
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 313.7498
+    endZ: 326.58328
+    baseHeight: 0.8
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 327.58328
+    endZ: 334.62112
+    baseHeight: 1
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 335.62112
+    endZ: 353.04102
+    baseHeight: 0.7
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 354.04102
+    endZ: 361.9086
+    baseHeight: 0.90000004
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 360.9086
+    endZ: 364.35614
+    baseHeight: 1.2
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 370.1717
+    endZ: 374.09744
+    baseHeight: 1.2
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 380.02817
+    endZ: 384.52063
+    baseHeight: 1.4000001
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 390.2775
+    endZ: 394.0855
+    baseHeight: 1
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 401.52975
+    endZ: 416.595
+    baseHeight: 1.1
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 417.595
+    endZ: 425.33133
+    baseHeight: 1.3000001
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 424.33133
+    endZ: 427.6086
+    baseHeight: 1.2
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 433.58044
+    endZ: 437.3575
+    baseHeight: 1.3000001
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 443.02493
+    endZ: 446.0328
+    baseHeight: 1.2
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 451.55478
+    endZ: 455.5593
+    baseHeight: 1.2
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 461.1849
+    endZ: 465.26587
+    baseHeight: 1
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 472.8277
+    endZ: 484.14874
+    baseHeight: 0.8
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 485.14874
+    endZ: 493.23978
+    baseHeight: 1
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 492.23978
+    endZ: 495.67395
+    baseHeight: 1.3000001
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 501.4081
+    endZ: 505.5194
+    baseHeight: 1.3000001
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 511.36877
+    endZ: 515.51465
+    baseHeight: 1.1
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 521.2781
+    endZ: 525.1764
+    baseHeight: 1.4000001
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 533.2056
+    endZ: 549.8044
+    baseHeight: 0.8
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 550.8044
+    endZ: 558.5942
+    baseHeight: 1
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 559.5942
+    endZ: 575.8053
+    baseHeight: 0.8
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 576.8053
+    endZ: 584.7708
+    baseHeight: 1
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 583.7708
+    endZ: 587.57605
+    baseHeight: 1.4000001
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 593.7021
+    endZ: 596.7989
+    baseHeight: 1.2
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 602.976
+    endZ: 606.6961
+    baseHeight: 1.4000001
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 612.2736
+    endZ: 615.9116
+    baseHeight: 1.3000001
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 621.6237
+    endZ: 625.2065
+    baseHeight: 1.2
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 631.35034
+    endZ: 635.37506
+    baseHeight: 1.3000001
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 640.8819
+    endZ: 645.3273
+    baseHeight: 1.3000001
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 651.30664
+    endZ: 655.5137
+    baseHeight: 1.4000001
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 661.30927
+    endZ: 664.97675
+    baseHeight: 1.2
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 670.73065
+    endZ: 673.933
+    baseHeight: 1.4000001
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 679.52673
+    endZ: 683.81134
+    baseHeight: 1.1
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 689.21594
+    endZ: 693.1571
+    baseHeight: 1.2
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 699.3508
+    endZ: 703.3045
+    baseHeight: 1.1
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 708.85297
+    endZ: 712.5283
+    baseHeight: 1.2
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 718.1894
+    endZ: 721.9322
+    baseHeight: 1.1
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 727.2019
+    endZ: 730.3706
+    baseHeight: 1.2
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 735.9687
+    endZ: 739.2436
+    baseHeight: 1.1
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 745.00684
+    endZ: 748.7222
+    baseHeight: 1
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 754.555
+    endZ: 758.7243
+    baseHeight: 1.1
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 764.8589
+    endZ: 768.118
+    baseHeight: 1
+    arcHeight: 1.2
+    count: 3
+  - lane: 0
+    startZ: 775.5603
+    endZ: 792.95276
+    baseHeight: 0.7
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 793.95276
+    endZ: 801.2891
+    baseHeight: 0.90000004
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 802.2891
+    endZ: 815.36584
+    baseHeight: 1
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 816.36584
+    endZ: 823.7912
+    baseHeight: 1.2
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 824.7912
+    endZ: 842.3894
+    baseHeight: 0.8
+    arcHeight: 0.6
+    count: 6
+  - lane: 0
+    startZ: 843.3894
+    endZ: 850.5121
+    baseHeight: 1
+    arcHeight: 2.5
+    count: 5
+  - lane: -1
+    startZ: 74.4219
+    endZ: 82.98202
+    baseHeight: 1.5
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 104.83229
+    endZ: 110.35816
+    baseHeight: 1.1999999
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 118.947174
+    endZ: 131.19032
+    baseHeight: 1
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 174.77846
+    endZ: 183.5506
+    baseHeight: 1.4
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 212.0824
+    endZ: 220.37273
+    baseHeight: 1.3
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 226.38362
+    endZ: 238.11769
+    baseHeight: 1.4
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 246.0926
+    endZ: 257.90326
+    baseHeight: 1.8
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 278.32114
+    endZ: 286.0392
+    baseHeight: 1.3
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 337.37155
+    endZ: 347.67596
+    baseHeight: 1.3
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 354.3527
+    endZ: 363.65588
+    baseHeight: 1.8
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 421.34625
+    endZ: 431.02457
+    baseHeight: 1.0999999
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 485.77454
+    endZ: 496.9353
+    baseHeight: 1.6
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 519.642
+    endZ: 530.3881
+    baseHeight: 1.4
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 539.25464
+    endZ: 547.8771
+    baseHeight: 1.4
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 554.3071
+    endZ: 563.88513
+    baseHeight: 1.5
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 570.3537
+    endZ: 581.73486
+    baseHeight: 1.9
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 619.30676
+    endZ: 630.5075
+    baseHeight: 1.4
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 637.7736
+    endZ: 645.7907
+    baseHeight: 1.5
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 691.3904
+    endZ: 696.4111
+    baseHeight: 1.7
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 721.2447
+    endZ: 728.985
+    baseHeight: 1.0999999
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 735.84955
+    endZ: 741.8561
+    baseHeight: 1.7
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 749.0055
+    endZ: 758.9767
+    baseHeight: 1.8
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 766.6948
+    endZ: 779.26825
+    baseHeight: 1.7
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 785.348
+    endZ: 794.49475
+    baseHeight: 1.8
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 801.1494
+    endZ: 810.1289
+    baseHeight: 1.6
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 817.2239
+    endZ: 822.9813
+    baseHeight: 1.4
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 44.973366
+    endZ: 55.874287
+    baseHeight: 1.9
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 62.177002
+    endZ: 69.59327
+    baseHeight: 2
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 76.14943
+    endZ: 85.292564
+    baseHeight: 1.7
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 108.26717
+    endZ: 115.87484
+    baseHeight: 1.0999999
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 166.20203
+    endZ: 175.81636
+    baseHeight: 1.8
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 256.81207
+    endZ: 266.5746
+    baseHeight: 2.1
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 294.84467
+    endZ: 303.2364
+    baseHeight: 1.9
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 326.98062
+    endZ: 335.6844
+    baseHeight: 2
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 357.63742
+    endZ: 365.8251
+    baseHeight: 1.3
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 373.24963
+    endZ: 381.4997
+    baseHeight: 1.7
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 390.1271
+    endZ: 396.85638
+    baseHeight: 1.0999999
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 429.3456
+    endZ: 439.187
+    baseHeight: 1.3
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 446.8702
+    endZ: 453.80325
+    baseHeight: 1.0999999
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 557.8647
+    endZ: 568.6555
+    baseHeight: 1.3
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 583.53235
+    endZ: 589.11896
+    baseHeight: 1.0999999
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 631.9235
+    endZ: 639.29706
+    baseHeight: 1.8
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 665.5725
+    endZ: 670.9308
+    baseHeight: 1.1999999
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 693.7752
+    endZ: 703.3771
+    baseHeight: 1.1999999
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 711.5679
+    endZ: 722.5373
+    baseHeight: 1
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 748.3086
+    endZ: 756.96216
+    baseHeight: 1.4
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 765.64545
+    endZ: 772.2594
+    baseHeight: 1.3
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 779.4597
+    endZ: 785.31195
+    baseHeight: 1.9
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 793.522
+    endZ: 805.0991
+    baseHeight: 1.3
+    arcHeight: 1.2
+    count: 5
+  fuelCans:
+  - lane: 0
+    z: 106.015076
+    height: 2.5
+  - lane: 0
+    z: 204.69992
+    height: 2.3999999
+  - lane: 0
+    z: 308.8509
+    height: 2.3
+  - lane: 0
+    z: 421.46317
+    height: 2.6999998
+  - lane: 0
+    z: 489.19424
+    height: 2.3999999
+  - lane: 0
+    z: 554.6993
+    height: 2.3999999
+  - lane: 0
+    z: 797.621
+    height: 2.3
+  - lane: 0
+    z: 820.0785
+    height: 2.6
+  - lane: 0
+    z: 846.95074
+    height: 2.3999999
+  fuelCanAmount: 1
+  kiteStrings: []
+  kiteStringFuelCut: 0.3
+  hasBossKite: 0
+  bossSwoopInterval: 4.5
+  coinsPerMetre: 0.4
+  newBestBonus: 25
+  coinsForSecondStar: 130
+  thirdStarRule: 3
+  thirdStarTarget: 2

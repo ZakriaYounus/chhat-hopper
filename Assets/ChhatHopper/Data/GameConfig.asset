@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1cb1c6fa1b1d274e980033473db0c5c, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GameConfig
+  zones:
+  - {fileID: 11400000, guid: eb1bfec133a95254f97c407d6ddf22b3, type: 2}
+  - {fileID: 11400000, guid: e7a0421e3700b864f83775ea2e2a17f0, type: 2}
+  - {fileID: 11400000, guid: 229ec8540d22248409f5c7680805fe97, type: 2}
+  - {fileID: 11400000, guid: 2502839c5ffd7d347a754a0bd67b7bba, type: 2}
+  - {fileID: 11400000, guid: a4a883cac07702347924b24e9f231315, type: 2}
+  - {fileID: 11400000, guid: a12e8af257ab2c84bb53e43d47bb13a4, type: 2}
+  - {fileID: 11400000, guid: 23c0ea54a643c3046be8f53af9b98723, type: 2}
+  - {fileID: 11400000, guid: 443a97778b706eb4891282adefbf9430, type: 2}
+  - {fileID: 11400000, guid: bdaffa9a7ea1f934caad8719c7e4e46e, type: 2}
+  - {fileID: 11400000, guid: ac165168227b1014bb7541dab9c0fc66, type: 2}
+  upgrades:
+  - {fileID: 11400000, guid: 4ef056524fa32f045afe23e7b719846b, type: 2}
+  - {fileID: 11400000, guid: dc42aa68986b0ff42b08a235abbd80c4, type: 2}
+  - {fileID: 11400000, guid: 8c2bec60b3112cf448030371c175d627, type: 2}
+  - {fileID: 11400000, guid: 52ac73c876e5adb4ebb8b044a17e1eea, type: 2}
+  jetpackTierLevels: 030000000600000009000000
+  adSeconds: 3
+  offlineCapMinutes: 120

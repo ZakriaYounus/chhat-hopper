@@ -1,0 +1,345 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dacbe958c1bfadd48b38b2dc7d67cb43, type: 3}
+  m_Name: Zone1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  zoneName: Zone 1 - Gully Start
+  description: Learn the take-off tap, the jetpack and the landing tap.
+  theme: 0
+  skyColor: {r: 0.43137255, g: 0.7764706, b: 1, a: 1}
+  goalDistance: 300
+  milestoneEvery: 50
+  laneWidth: 3.4
+  roofWidth: 3
+  startZ: 0
+  playerStartZ: 1
+  playerStartHeight: 0.1
+  takeoffLineZ: 28
+  timingBarAfterLine: 2.5
+  killHeight: -6
+  roofs:
+  - lane: 0
+    startZ: 0
+    length: 30.5
+    height: 0
+    type: {fileID: 11400000, guid: 7fb8dea7087376f42bf3301b8c3f8d71, type: 2}
+  - lane: 0
+    startZ: 34
+    length: 16.741344
+    height: 0.3
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 54.49991
+    length: 19.764238
+    height: -0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 78.259094
+    length: 15.167725
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 97.949585
+    length: 18.892038
+    height: 0.4
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 121.20239
+    length: 19.105743
+    height: 0.3
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 144.97514
+    length: 17.019848
+    height: 0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 166.90509
+    length: 18.323214
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 189.4538
+    length: 19.26495
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 212.52368
+    length: 16.475428
+    height: 0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 233.55916
+    length: 17.777203
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 255.84914
+    length: 17.684978
+    height: 0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 277.63028
+    length: 17.488764
+    height: -0.3
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 0
+    startZ: 299.47568
+    length: 40.524323
+    height: 0
+    type: {fileID: 11400000, guid: 7fb8dea7087376f42bf3301b8c3f8d71, type: 2}
+  - lane: -1
+    startZ: 44.24262
+    length: 11.004383
+    height: 0
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: -1
+    startZ: 106.13006
+    length: 9.34989
+    height: -0.1
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: -1
+    startZ: 182.14644
+    length: 11.49095
+    height: 0.3
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: -1
+    startZ: 210.90393
+    length: 8.70404
+    height: 0.5
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: -1
+    startZ: 239.75653
+    length: 8.395927
+    height: 0.1
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: -1
+    startZ: 252.07796
+    length: 8.507354
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: -1
+    startZ: 274.25565
+    length: 8.879699
+    height: -0.3
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 79.38408
+    length: 15.341074
+    height: 0.3
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 1
+    startZ: 122.89929
+    length: 14.157717
+    height: 0
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 178.64603
+    length: 12.375478
+    height: 0.1
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 209.06183
+    length: 15.53385
+    height: -0
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  - lane: 1
+    startZ: 228.13281
+    length: 15.761626
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 1
+    startZ: 247.10837
+    length: 10.179437
+    height: 0.6
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 1
+    startZ: 262.64996
+    length: 8.748098
+    height: -0.2
+    type: {fileID: 11400000, guid: 6f87510f60edad54a97a26e252442c2a, type: 2}
+  - lane: 1
+    startZ: 277.18652
+    length: 8.176128
+    height: 0.1
+    type: {fileID: 11400000, guid: 5b19a57e0d2127943a0fa3e54dd72ffa, type: 2}
+  coinArcs:
+  - lane: 0
+    startZ: 29
+    endZ: 33.5
+    baseHeight: 1.2
+    arcHeight: 2.5
+    count: 4
+  - lane: 0
+    startZ: 48.741344
+    endZ: 56.49991
+    baseHeight: 1.5
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 72.264145
+    endZ: 80.259094
+    baseHeight: 1.1
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 91.42682
+    endZ: 99.949585
+    baseHeight: 1
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 114.84162
+    endZ: 123.20239
+    baseHeight: 1.6
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 138.30814
+    endZ: 146.97514
+    baseHeight: 1.5
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 159.995
+    endZ: 168.90509
+    baseHeight: 1.3000001
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 183.2283
+    endZ: 191.4538
+    baseHeight: 1
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 206.71875
+    endZ: 214.52368
+    baseHeight: 1
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 226.99911
+    endZ: 235.55916
+    baseHeight: 1.2
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 249.33636
+    endZ: 257.84912
+    baseHeight: 1
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 271.53412
+    endZ: 279.63028
+    baseHeight: 1.4000001
+    arcHeight: 2.5
+    count: 5
+  - lane: 0
+    startZ: 293.11905
+    endZ: 301.47568
+    baseHeight: 0.90000004
+    arcHeight: 2.5
+    count: 5
+  - lane: -1
+    startZ: 45.74262
+    endZ: 53.747
+    baseHeight: 1.4
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 183.64644
+    endZ: 192.13739
+    baseHeight: 1.7
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 241.25653
+    endZ: 246.65247
+    baseHeight: 1.5
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 253.57796
+    endZ: 259.0853
+    baseHeight: 1.1999999
+    arcHeight: 1.2
+    count: 5
+  - lane: -1
+    startZ: 275.75565
+    endZ: 281.63535
+    baseHeight: 1.0999999
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 80.88408
+    endZ: 93.22515
+    baseHeight: 1.7
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 124.39929
+    endZ: 135.557
+    baseHeight: 1.4
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 180.14603
+    endZ: 189.5215
+    baseHeight: 1.5
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 210.56183
+    endZ: 223.09567
+    baseHeight: 1.4
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 229.63281
+    endZ: 242.39444
+    baseHeight: 1.1999999
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 248.60837
+    endZ: 255.78781
+    baseHeight: 2
+    arcHeight: 1.2
+    count: 5
+  - lane: 1
+    startZ: 264.14996
+    endZ: 269.89807
+    baseHeight: 1.1999999
+    arcHeight: 1.2
+    count: 5
+  fuelCans:
+  - lane: 0
+    z: 95.6882
+    height: 2.3999999
+  - lane: 0
+    z: 164.45004
+    height: 2.6999998
+  - lane: 0
+    z: 253.59274
+    height: 2.3999999
+  fuelCanAmount: 1
+  kiteStrings: []
+  kiteStringFuelCut: 0.3
+  hasBossKite: 0
+  bossSwoopInterval: 4.5
+  coinsPerMetre: 0.4
+  newBestBonus: 25
+  coinsForSecondStar: 40
+  thirdStarRule: 0
+  thirdStarTarget: 3

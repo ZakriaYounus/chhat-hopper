@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c39f78fcff449742b1bbc817e9c3a3e, type: 3}
+  m_Name: Upgrade_JetpackFuel
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  type: 1
+  displayName: Jetpack Fuel
+  descriptionFormat: Fuel +{0:0.0}s > +{1:0.0}s
+  baseCost: 100
+  costGrowth: 1.5
+  baseValue: 0
+  valuePerLevel: 0.4
+  maxLevel: 10

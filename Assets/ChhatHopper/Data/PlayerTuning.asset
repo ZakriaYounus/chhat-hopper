@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f05df95ed6d697478bc85a9273bcab1, type: 3}
+  m_Name: PlayerTuning
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerTuning
+  runSpeed: 10
+  minSpeed: 6.5
+  maxSpeed: 18
+  stopDeceleration: 25
+  timingBarLead: 10
+  perfectZone: 0.75
+  goodZone: 2
+  takeoffVelocity: 8
+  perfectTakeoffMultiplier: 1.3
+  goodTakeoffMultiplier: 1.1
+  okTakeoffMultiplier: 0.85
+  perfectSpeedBonus: 1.1
+  gravityMultiplier: 1.6
+  glideFallSpeed: 3.5
+  coyoteTime: 0.08
+  groundCheckDistance: 0.15
+  fuelMax: 2
+  fuelBurnPerSecond: 1
+  thrustAcceleration: 30
+  maxRiseSpeed: 6
+  forwardThrustAcceleration: 3
+  bounceVelocity: 7
+  landingWindow: 0.45
+  perfectLandingWindow: 0.15
+  goodLandingWindow: 0.3
+  earlyTapBuffer: 0.12
+  perfectBounceMultiplier: 1.2
+  lateBounceMultiplier: 0.85
+  perfectStreakForRefill: 3
+  laneSnap: 10
+  maxSideSpeed: 12
