@@ -49,3 +49,5 @@ crashlytics-build.properties
 # Local tool settings and submission documents (shared through the Drive folder, not the repo)
 /.claude/
 /Submission/
+/Assets/ChhatHopper/graphify-out/
+/Assets/ChhatHopper/graphify-out.meta
