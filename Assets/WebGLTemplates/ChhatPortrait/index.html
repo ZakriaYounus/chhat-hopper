@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes">
+    <title>{{{ PRODUCT_NAME }}}</title>
+    <style>
+      /* Chhat Hopper: a portrait 9:16 game that fits any browser window (desktop or phone). */
+      html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #1b0f2a; font-family: Arial, sans-serif; }
+      #unity-canvas { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: #6ec6ff; outline: none; }
+      #loading { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); color: #f2a900; text-align: center; font-weight: bold; }
+      #loading .bar { width: 240px; height: 14px; margin: 12px auto 0; border-radius: 7px; background: #3a2350; overflow: hidden; }
+      #loading .fill { width: 0%; height: 100%; background: #f2a900; }
+    </style>
+  </head>
+  <body>
+    <canvas id="unity-canvas" tabindex="-1"></canvas>
+    <div id="loading">CHHAT HOPPER<div class="bar"><div class="fill" id="fill"></div></div></div>
+    <script src="Build/{{{ LOADER_FILENAME }}}"></script>
+    <script>
+      var canvas = document.querySelector("#unity-canvas");
+      function fit() {
+        var w = window.innerWidth, h = window.innerHeight;
+        var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+        var cw = mobile ? w : Math.min(w, h * 9 / 16);
+        var ch = mobile ? h : cw * 16 / 9;
+        canvas.style.width = cw + "px";
+        canvas.style.height = ch + "px";
+      }
+      window.addEventListener("resize", fit);
+      fit();
+
+      createUnityInstance(canvas, {
+        arguments: [],
+        dataUrl: "Build/{{{ DATA_FILENAME }}}",
+        frameworkUrl: "Build/{{{ FRAMEWORK_FILENAME }}}",
+#if USE_THREADS
+        workerUrl: "Build/{{{ WORKER_FILENAME }}}",
+#endif
+#if USE_WASM
+        codeUrl: "Build/{{{ CODE_FILENAME }}}",
+#endif
+#if SYMBOLS_FILENAME
+        symbolsUrl: "Build/{{{ SYMBOLS_FILENAME }}}",
+#endif
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+        productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+        productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}},
+        autoSyncPersistentDataPath: true,
+      }, function (progress) {
+        document.getElementById("fill").style.width = Math.round(progress * 100) + "%";
+      }).then(function () {
+        document.getElementById("loading").style.display = "none";
+        canvas.focus();
+      }).catch(function (message) {
+        alert(message);
+      });
+    </script>
+  </body>
+</html>
