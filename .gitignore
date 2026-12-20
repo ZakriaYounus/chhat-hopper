@@ -1,0 +1,51 @@
+# Unity generated folders (rebuilt automatically, never commit)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/ProfilerCaptures/
+
+# Builds (share these as a Drive / itch.io link instead; they are large)
+/[Bb]uild/
+/[Bb]uilds/
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+.DS_Store
+Thumbs.db
+
+# Crash and analytics files
+sysinfo.txt
+crashlytics-build.properties
+
+# Android signing keys must never be public
+*.keystore
+*.jks
+
+# Local tool output
+/graphify-out/
+/.utmp/
+
+# Local tool settings and submission documents (shared through the Drive folder, not the repo)
+/.claude/
+/Submission/

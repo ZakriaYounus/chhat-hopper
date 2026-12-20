@@ -1,0 +1,16 @@
+# Unity YAML assets: always LF, merge as text
+*.unity   text eol=lf
+*.prefab  text eol=lf
+*.asset   text eol=lf
+*.meta    text eol=lf
+*.mat     text eol=lf
+*.anim    text eol=lf
+*.controller text eol=lf
+*.cs      text diff=csharp
+# Binary files
+*.png binary
+*.jpg binary
+*.fbx binary
+*.blend binary
+*.ttf binary
+*.wav binary
