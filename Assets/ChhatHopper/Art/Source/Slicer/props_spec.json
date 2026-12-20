@@ -1,0 +1,470 @@
+[
+ {
+  "name": "haveli_a",
+  "mode": "key",
+  "box": [
+   8,
+   148,
+   158,
+   318
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "haveli_b",
+  "mode": "key",
+  "box": [
+   160,
+   148,
+   312,
+   318
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "building_wall",
+  "mode": "key",
+  "box": [
+   316,
+   148,
+   424,
+   314
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "rooftop_module",
+  "mode": "key",
+  "box": [
+   434,
+   144,
+   604,
+   312
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "tank_m",
+  "mode": "key",
+  "box": [
+   94,
+   404,
+   158,
+   488
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "tank_l",
+  "mode": "key",
+  "box": [
+   168,
+   374,
+   257,
+   488
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "tank_stand",
+  "mode": "key",
+  "box": [
+   276,
+   354,
+   369,
+   488
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "ac_unit",
+  "mode": "key",
+  "box": [
+   455,
+   398,
+   544,
+   478
+  ],
+  "tol": 26,
+  "scale": 2
+ },
+ {
+  "name": "satellite_dish",
+  "mode": "key",
+  "box": [
+   550,
+   368,
+   632,
+   484
+  ],
+  "tol": 26,
+  "scale": 2
+ },
+ {
+  "name": "flag_pakistan",
+  "mode": "key",
+  "box": [
+   12,
+   548,
+   86,
+   648
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "bunting",
+  "mode": "key",
+  "box": [
+   88,
+   552,
+   214,
+   646
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "truck_art_panel",
+  "mode": "key",
+  "box": [
+   278,
+   546,
+   376,
+   646
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "floral_motif",
+  "mode": "key",
+  "box": [
+   382,
+   546,
+   456,
+   646
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "kite_pink",
+  "mode": "key",
+  "box": [
+   463,
+   556,
+   527,
+   652
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "kite_yellow",
+  "mode": "key",
+  "box": [
+   527,
+   556,
+   584,
+   652
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "kite_green",
+  "mode": "key",
+  "box": [
+   587,
+   556,
+   640,
+   652
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "kite_blue",
+  "mode": "key",
+  "box": [
+   644,
+   556,
+   692,
+   652
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "kite_orange",
+  "mode": "key",
+  "box": [
+   690,
+   556,
+   756,
+   652
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "kite_boss",
+  "mode": "key",
+  "box": [
+   772,
+   532,
+   928,
+   664
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "pigeon_standing",
+  "mode": "key",
+  "box": [
+   990,
+   568,
+   1072,
+   644
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "pigeon_flying",
+  "mode": "key",
+  "box": [
+   1070,
+   560,
+   1154,
+   642
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "clouds",
+  "mode": "key",
+  "box": [
+   1166,
+   540,
+   1268,
+   614
+  ],
+  "tol": 16,
+  "scale": 2
+ },
+ {
+  "name": "birds_far",
+  "mode": "key",
+  "box": [
+   1238,
+   612,
+   1310,
+   642
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "coin",
+  "mode": "key",
+  "box": [
+   16,
+   732,
+   80,
+   794
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "fuel_can",
+  "mode": "key",
+  "box": [
+   104,
+   724,
+   178,
+   798
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "landing_ring",
+  "mode": "key",
+  "box": [
+   192,
+   718,
+   320,
+   794
+  ],
+  "tol": 24,
+  "scale": 2
+ },
+ {
+  "name": "milestone_flag",
+  "mode": "key",
+  "box": [
+   444,
+   702,
+   506,
+   800
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "goal_flag",
+  "mode": "key",
+  "box": [
+   536,
+   708,
+   608,
+   804
+  ],
+  "tol": 30,
+  "scale": 2
+ },
+ {
+  "name": "jetpack_flame",
+  "mode": "key",
+  "box": [
+   824,
+   706,
+   880,
+   804
+  ],
+  "tol": 24,
+  "scale": 2
+ },
+ {
+  "name": "dust_puff",
+  "mode": "key",
+  "box": [
+   900,
+   712,
+   1020,
+   798
+  ],
+  "tol": 14,
+  "scale": 2
+ },
+ {
+  "name": "perfect_effect",
+  "mode": "key",
+  "box": [
+   1020,
+   704,
+   1126,
+   804
+  ],
+  "tol": 22,
+  "scale": 2
+ },
+ {
+  "name": "impact",
+  "mode": "key",
+  "box": [
+   1136,
+   702,
+   1308,
+   804
+  ],
+  "tol": 22,
+  "scale": 2
+ },
+ {
+  "name": "player_front",
+  "mode": "key",
+  "box": [
+   6,
+   866,
+   126,
+   1104
+  ],
+  "tol": 28,
+  "scale": 2
+ },
+ {
+  "name": "player_side",
+  "mode": "key",
+  "box": [
+   152,
+   868,
+   214,
+   1104
+  ],
+  "tol": 28,
+  "scale": 2
+ },
+ {
+  "name": "player_back",
+  "mode": "key",
+  "box": [
+   238,
+   866,
+   350,
+   1104
+  ],
+  "tol": 28,
+  "scale": 2
+ },
+ {
+  "name": "jetpack_deco",
+  "mode": "key",
+  "box": [
+   356,
+   886,
+   494,
+   1088
+  ],
+  "tol": 28,
+  "scale": 2
+ },
+ {
+  "name": "food_stall",
+  "mode": "key",
+  "box": [
+   508,
+   902,
+   664,
+   1100
+  ],
+  "tol": 28,
+  "scale": 2
+ },
+ {
+  "name": "wall_decor",
+  "mode": "key",
+  "box": [
+   662,
+   886,
+   800,
+   1096
+  ],
+  "tol": 28,
+  "scale": 2
+ },
+ {
+  "name": "fort_gate",
+  "mode": "key",
+  "box": [
+   794,
+   858,
+   1058,
+   1100
+  ],
+  "tol": 28,
+  "scale": 2
+ }
+]
